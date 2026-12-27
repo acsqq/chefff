@@ -33,27 +33,35 @@ function totals() {
   return all;
 }
 
-function groceries() {
-  const all = Object.entries(totals());
-  const meals = RECIPES.map(r => `<div class="step"><span>${r.name}</span>
+// Used by both Groceries and Pack, so the two always show the same servings.
+function steppers() {
+  return RECIPES.map(r => `<div class="step"><span>${r.name}</span>
     <button data-meal="${r.id}" data-by="-1" aria-label="Fewer ${r.name}">−</button><b>${servings[r.id]}</b>
     <button data-meal="${r.id}" data-by="1" aria-label="More ${r.name}">+</button></div>`).join("");
+}
+
+function groceries() {
+  const all = Object.entries(totals());
   const sections = ["Protein", "Veg & dairy", "Pantry"].map(s => {
     const items = all.filter(([, v]) => v.section === s);
     if (!items.length) return "";
     return `<h2>${s}</h2>` + items.map(([name, v]) =>
       box("buy:" + name, v.qty ? `${name} <em>${v.qty}${v.unit === "g" ? "g" : " " + v.unit}</em>` : name)).join("");
   }).join("");
-  return `<h1>Groceries</h1><p class="muted">How many of each meal are you making?</p>${meals}
+  return `<h1>Groceries</h1><p class="muted">How many of each meal are you making?</p>${steppers()}
     ${sections || '<p class="muted">Add a meal to see its groceries.</p>'}
     <div class="chips"><button data-clear="buy:">Untick all</button></div>`;
 }
 
 function freezeDay() {
-  const kits = RECIPES.filter(r => servings[r.id]).map(r =>
-    `<h2>${r.name} <small class="muted">× ${servings[r.id]}</small></h2>` +
-    r.frozen.map((item, i) => box(`kit:${r.id}:${i}`, item)).join("")).join("");
-  return `<h1>Freeze day checklist</h1><p class="muted">Quantities are per serving.</p>${kits}
+  const kits = RECIPES.filter(r => servings[r.id]).map(r => {
+    const n = servings[r.id];
+    const contents = r.frozen.map(item => `<li>${item}</li>`).join("");
+    const boxes = Array.from({ length: n }, (_, i) => box(`kit:${r.id}:${i}`, `Portion ${i + 1} of ${n} packed`)).join("");
+    return `<h2>${r.name} <small class="muted">× ${n}</small></h2><p class="muted">In each portion:</p><ul>${contents}</ul>${boxes}`;
+  }).join("");
+  return `<h1>Freeze day checklist</h1><p class="muted">How many of each meal are you packing?</p>${steppers()}
+    ${kits || '<p class="muted">Add a meal to see what to pack.</p>'}
     <h2>Finish</h2>${box("kit:label", "Label each bag with dish and date")}${box("kit:flat", "Freeze flat, raw meat in its own bag")}
     <p class="muted">Use within about 3 months. Add eggs and soft or silken tofu fresh.</p>
     <div class="chips"><button data-clear="kit:">Untick all</button></div>`;
