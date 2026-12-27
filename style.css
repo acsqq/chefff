@@ -39,3 +39,6 @@ nav{display:flex;gap:16px}
 .step span{flex:1}
 .step button{width:36px;height:36px;border-radius:50%;border:1.5px solid #1f1f1f;background:#fff;color:#1f1f1f;font-size:1.2rem;cursor:pointer}
 .step b{min-width:1.5em;text-align:center}
+header{flex-wrap:wrap;gap:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{padding:6px 12px;border:1px solid #555;border-radius:99px;white-space:nowrap}
