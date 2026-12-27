@@ -9,5 +9,5 @@ function freezer() {
       <button data-stock="${r.id}" data-by="1" aria-label="Added one ${r.name}">+</button></div>`;
   }).join("");
   const total = RECIPES.reduce((sum, r) => sum + (stock[r.id] || 0), 0);
-  return `<h1>In the freezer</h1><p class="muted">${total} kits. Tap + when you pack one and − when you cook one.</p>${rows}`;
+  return `<h1>In the freezer</h1><p class="muted">${total} ${total === 1 ? "kit" : "kits"}. Tap + when you pack one and − when you cook one.</p>${rows}`;
 }
