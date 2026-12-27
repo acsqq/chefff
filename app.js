@@ -24,7 +24,7 @@ function recipe(r) {
 
 function show() {
   const h = location.hash.slice(1), r = RECIPES.find(x => x.id == h);
-  app.innerHTML = r ? recipe(r) : h == "freeze-day" ? freezeDay() : h == "groceries" ? groceries() : home();
+  app.innerHTML = r ? recipe(r) : h == "freeze-day" ? freezeDay() : h == "groceries" ? groceries() : h == "freezer" ? freezer() : home();
 }
 
 app.addEventListener("click", e => {
@@ -36,6 +36,11 @@ app.addEventListener("click", e => {
     save("servings", servings);
     for (const k in ticked) if (k.startsWith("buy:")) delete ticked[k];
     save("ticked", ticked);
+    show();
+  }
+  if (b.dataset.stock) {
+    stock[b.dataset.stock] = Math.max(0, (stock[b.dataset.stock] || 0) + Number(b.dataset.by));
+    save("stock", stock);
     show();
   }
   if (b.dataset.clear) {
@@ -58,3 +63,6 @@ app.addEventListener("change", e => {
 });
 addEventListener("hashchange", () => { rice = 0; show(); scrollTo(0, 0); });
 show();
+
+// Offline support (GitHub Pages only; ignored where service workers are blocked).
+try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch {}
