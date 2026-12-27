@@ -28,8 +28,6 @@ ol li{counter-increment:s;margin-bottom:18px}
 ol li::before{content:"Step " counter(s);display:block;font-weight:800}
 .float{position:fixed;left:0;right:0;bottom:0;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);border-top:1px solid #e6e6e6}
 .float a{display:block;max-width:604px;margin:auto;text-align:center;background:#c4361c;color:#fff;font-weight:700;padding:14px;border-radius:99px}
-.cover,.hero{background:linear-gradient(transparent 40%,rgba(0,0,0,.6)),var(--img) center/cover,var(--c);text-shadow:0 1px 4px rgba(0,0,0,.6)}
-.hero{display:flex;flex-direction:column;justify-content:flex-end;min-height:220px}
 nav{display:flex;gap:16px}
 .check{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid #e6e6e6;cursor:pointer}
 .check input{width:22px;height:22px;flex:none;accent-color:#c4361c}
@@ -42,3 +40,6 @@ nav{display:flex;gap:16px}
 header{flex-wrap:wrap;gap:10px}
 nav{display:flex;flex-wrap:wrap;gap:8px}
 nav a{padding:6px 12px;border:1px solid #555;border-radius:99px;white-space:nowrap}
+.cover,.hero{background:var(--img) center/cover,var(--c)}
+.cover i{font:700 .75rem system-ui;font-style:normal;background:#fff;color:#1f1f1f;border-radius:99px;padding:3px 10px}
+.hero{aspect-ratio:4/3;padding:0}

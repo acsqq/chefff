@@ -8,12 +8,12 @@ function home() {
   return `<h1>What are we cooking?</h1>` +
     chips("filter", [["All", "All"], ["Lunch", "Lunch (lighter)"], ["Dinner", "Dinner (heavier)"]], filter) +
     `<div class="grid">` + RECIPES.filter(r => filter == "All" || r.meal == filter).map(r =>
-      `<a class="tile" href="#${r.id}"><span class="cover" style="--c:${r.color};--img:url(images/${r.id}.jpg)">${r.meal}</span><b>${r.name}</b><small>${r.mins} min · ${r.kcal} kcal</small></a>`
+      `<a class="tile" href="#${r.id}"><span class="cover" style="--c:${r.color};--img:url(images/${r.id}.svg)"><i>${r.meal}</i></span><b>${r.name}</b><small>${r.mins} min · ${r.kcal} kcal</small></a>`
     ).join("") + `</div>`;
 }
 
 function recipe(r) {
-  return `<div class="hero" style="--c:${r.color};--img:url(images/${r.id}.jpg)">${r.meal}<h1>${r.name}</h1></div>
+  return `<div class="hero" style="--c:${r.color};--img:url(images/${r.id}.svg)"></div><p class="muted">${r.meal}</p><h1>${r.name}</h1>
   <div class="stats"><div><b>${r.mins} min</b>approx. cook</div><div><b>1</b>serving</div><div><b id="total">${r.kcal + rice}</b>kcal approx.</div></div>
   ${r.note ? `<p class="muted">${r.note}</p>` : ""}
   <h2>Add rice?</h2>${chips("rice", [[0, "No rice"], [100, "+100 kcal (~75g)"], [150, "+150 kcal (~115g)"], [200, "+200 kcal (~155g)"]], rice)}
