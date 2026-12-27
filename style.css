@@ -28,3 +28,5 @@ ol li{counter-increment:s;margin-bottom:18px}
 ol li::before{content:"Step " counter(s);display:block;font-weight:800}
 .float{position:fixed;left:0;right:0;bottom:0;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);border-top:1px solid #e6e6e6}
 .float a{display:block;max-width:604px;margin:auto;text-align:center;background:#c4361c;color:#fff;font-weight:700;padding:14px;border-radius:99px}
+.cover,.hero{background:linear-gradient(transparent 40%,rgba(0,0,0,.6)),var(--img) center/cover,var(--c);text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.hero{display:flex;flex-direction:column;justify-content:flex-end;min-height:220px}
