@@ -22,26 +22,39 @@ function recipe(r) {
   <div class="float"><a href="${r.tiktok}" target="_blank" rel="noopener">▶ Watch on TikTok</a></div>`;
 }
 
-function freezeDay() {
-  return `<h1>Freeze day</h1>` + RECIPES.map(r => `<h2>${r.name}</h2><ul>${list(r.frozen)}</ul>`).join("") +
-    `<h2>Tips</h2><ul><li>Label each bag with the dish and date, and freeze it flat.</li><li>Keep raw meat in its own bag.</li><li>Use within about 3 months for best quality.</li><li>Add eggs and soft or silken tofu fresh.</li></ul>`;
-}
-
 function show() {
   const h = location.hash.slice(1), r = RECIPES.find(x => x.id == h);
-  app.innerHTML = r ? recipe(r) : h == "freeze-day" ? freezeDay() : home();
+  app.innerHTML = r ? recipe(r) : h == "freeze-day" ? freezeDay() : h == "groceries" ? groceries() : home();
 }
 
 app.addEventListener("click", e => {
   const b = e.target.closest("button"), li = e.target.closest(".ing li");
   if (li) li.classList.toggle("done");
   if (!b) return;
+  if (b.dataset.meal) {
+    servings[b.dataset.meal] = Math.max(0, Math.min(14, servings[b.dataset.meal] + Number(b.dataset.by)));
+    save("servings", servings);
+    for (const k in ticked) if (k.startsWith("buy:")) delete ticked[k];
+    save("ticked", ticked);
+    show();
+  }
+  if (b.dataset.clear) {
+    for (const k in ticked) if (k.startsWith(b.dataset.clear)) delete ticked[k];
+    save("ticked", ticked);
+    show();
+  }
   if (b.dataset.filter) { filter = b.dataset.filter; show(); }
   if (b.dataset.rice) {
     rice = Number(b.dataset.rice);
     b.parentNode.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x == b));
     document.getElementById("total").textContent = RECIPES.find(r => r.id == location.hash.slice(1)).kcal + rice;
   }
+});
+app.addEventListener("change", e => {
+  const key = e.target.dataset.tick;
+  if (!key) return;
+  ticked[key] = e.target.checked;
+  save("ticked", ticked);
 });
 addEventListener("hashchange", () => { rice = 0; show(); scrollTo(0, 0); });
 show();
