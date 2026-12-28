@@ -12,7 +12,7 @@ frozen:["1 bag sliced pork collar, 140g","1 veg bag: 140g cabbage, 15g onion, 50
 fresh:["1 tsp dashi powder","½ tbsp fish sauce","150g water","Optional dip: 1 tsp chilli crunch + 1 tbsp ponzu"],
 steps:["The night before, move the pork to the fridge.","Spread the frozen veg in a pan and lay the pork on top in one layer.","Add the water, dashi and fish sauce.","Cover and steam on medium for 10–12 min, until the pork has no pink and the cabbage is soft.","Mix the dip and serve."]},
 {id:"soup",meal:"Dinner",name:"Tomato spinach tofu skin soup",kcal:372, mins:15, color:"#b5472f", tiktok:"https://vt.tiktok.com/ZStLHtSPp/",
-frozen:["1 soup bag: 1 tomato (chopped), 1 cup spinach, 85g tofu skin, minced garlic"],
+frozen:["1 soup bag: 1 tomato (chopped), 30g spinach, 85g tofu skin, minced garlic"],
 fresh:["1 egg","250g chicken bone broth","150g water","1 tbsp soy sauce","1 tbsp hoisin","1 tsp sugar","Dashi, to taste"],
 steps:["Put broth, water, soy sauce, hoisin, sugar and dashi in a pot and bring to a boil.","Add the soup bag straight from frozen.","Simmer until the tomato is soft and the tofu skin is tender, about 6–8 min.","Beat the egg, pour it in slowly while stirring, and cook until set."]},
 {id:"tofu", note:"Calories are for chicken breast. With pork collar it is about 700 kcal.",meal:"Dinner",name:"Pork or chicken with tofu and eggs",kcal:520, mins:20, color:"#7a3e5c", tiktok:"https://vt.tiktok.com/ZStLHaPBg/",

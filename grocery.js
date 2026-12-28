@@ -1,6 +1,6 @@
 // [name, quantity, unit, section]. Quantity 0 means "check your pantry".
 const NEEDS = {
-  soup: [["Eggs",1,"","Protein"],["Tofu skin (tau kee)",85,"g","Protein"],["Tomato",1,"","Veg & dairy"],["Spinach",1,"cup","Veg & dairy"],["Garlic",0,"","Veg & dairy"],["Chicken bone broth",250,"g","Pantry"],["Soy sauce",1,"tbsp","Pantry"],["Hoisin",1,"tbsp","Pantry"],["Sugar",1,"tsp","Pantry"],["Dashi powder",0,"","Pantry"]],
+  soup: [["Eggs",1,"","Protein"],["Tofu skin (tau kee)",85,"g","Protein"],["Tomato",1,"","Veg & dairy"],["Spinach",30,"g","Veg & dairy"],["Garlic",0,"","Veg & dairy"],["Chicken bone broth",250,"g","Pantry"],["Soy sauce",1,"tbsp","Pantry"],["Hoisin",1,"tbsp","Pantry"],["Sugar",1,"tsp","Pantry"],["Dashi powder",0,"","Pantry"]],
   pork: [["Sliced pork collar",140,"g","Protein"],["Cabbage",140,"g","Veg & dairy"],["Onion",15,"g","Veg & dairy"],["Enoki",50,"g","Veg & dairy"],["Dashi powder",0,"","Pantry"],["Fish sauce",0.5,"tbsp","Pantry"],["Chilli crunch (optional)",1,"tsp","Pantry"],["Ponzu (optional)",1,"tbsp","Pantry"]],
   gratin: [["Eggs",2,"","Protein"],["Silken/soft tofu",150,"g","Protein"],["Mozzarella",1,"handful","Veg & dairy"],["Tomato pasta sauce",5,"tbsp","Pantry"]],
   tofu: [["Sliced pork collar",170,"g","Protein"],["Silken/soft tofu",200,"g","Protein"],["Eggs",2,"","Protein"],["Soy sauce",1,"tbsp","Pantry"],["Ketchup",1,"tbsp","Pantry"],["Cornstarch",0.5,"tsp","Pantry"]],

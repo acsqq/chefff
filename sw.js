@@ -1,5 +1,5 @@
 // Network first, so updates show up; the saved copy is used when offline.
-const CACHE = "chefff-v7";
+const CACHE = "chefff-v8";
 const FILES = ["./", "index.html", "style.css?v=5", "recipes.js", "grocery.js", "stock.js", "app.js?v=3", "images/logo.svg", "images/soup.svg", "images/pork.svg", "images/gratin.svg", "images/tofu.svg", "images/napa.svg", "images/eggs.svg",
   "manifest.webmanifest", "icons/icon.svg", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png"];
 
