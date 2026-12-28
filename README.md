@@ -1,4 +1,4 @@
-# Freezer Cookbook
+# Chef
 
 Six freezer-friendly lunches and dinners, one serving each.
 
