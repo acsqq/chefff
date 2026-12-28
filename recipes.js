@@ -9,18 +9,18 @@ fresh:["2 eggs","About 300g silken tofu","1 tbsp soy sauce","1 tsp sesame oil","
 steps:["Beat the eggs in a deep microwave-safe bowl.","Add the tofu and break it into big spoonfuls.","Microwave for 3 min, stir gently, then 1–2 min more until the egg is set.","Top with green onion, soy sauce, sesame oil and sesame seeds."]},
 {id:"pork",meal:"Lunch / Dinner",name:"Steamed pork and veg",kcal:400, note:"Calories are estimated for pork collar.", mins:20, color:"#3f6b45", tiktok:"https://vt.tiktok.com/ZStLHqgqe/",
 frozen:["1 bag sliced pork collar, 140g","1 veg bag: 140g cabbage, 15g onion, 50g enoki"],
-fresh:["1 tsp dashi powder","½ tbsp fish sauce","120–180ml water","Optional dip: 1 tsp chilli crunch + 1 tbsp ponzu"],
+fresh:["1 tsp dashi powder","½ tbsp fish sauce","150g water","Optional dip: 1 tsp chilli crunch + 1 tbsp ponzu"],
 steps:["The night before, move the pork to the fridge.","Spread the frozen veg in a pan and lay the pork on top in one layer.","Add the water, dashi and fish sauce.","Cover and steam on medium for 10–12 min, until the pork has no pink and the cabbage is soft.","Mix the dip and serve."]},
 {id:"soup",meal:"Dinner",name:"Tomato spinach tofu skin soup",kcal:372, mins:15, color:"#b5472f", tiktok:"https://vt.tiktok.com/ZStLHtSPp/",
 frozen:["1 soup bag: 1 tomato (chopped), 1 cup spinach, 85g tofu skin, minced garlic"],
-fresh:["1 egg","1 serving chicken bone broth + water","1 tbsp soy sauce","1 tbsp hoisin","1 tsp sugar","Dashi, to taste"],
+fresh:["1 egg","250g chicken bone broth","150g water","1 tbsp soy sauce","1 tbsp hoisin","1 tsp sugar","Dashi, to taste"],
 steps:["Put broth, water, soy sauce, hoisin, sugar and dashi in a pot and bring to a boil.","Add the soup bag straight from frozen.","Simmer until the tomato is soft and the tofu skin is tender, about 6–8 min.","Beat the egg, pour it in slowly while stirring, and cook until set."]},
 {id:"tofu", note:"Calories are for chicken breast. With pork collar it is about 700 kcal.",meal:"Dinner",name:"Pork or chicken with tofu and eggs",kcal:520, mins:20, color:"#7a3e5c", tiktok:"https://vt.tiktok.com/ZStLHaPBg/",
-frozen:["1 meat bag: 170g sliced pork collar or chicken, with 1 tbsp soy sauce, 1 tbsp ketchup, ½ tsp cornstarch, 2 tbsp water"],
+frozen:["1 meat bag: 170g sliced pork collar or chicken, with 1 tbsp soy sauce, 1 tbsp ketchup, ½ tsp cornstarch, 30g water"],
 fresh:["200g soft tofu","2 eggs"],
 steps:["The night before, move the meat bag to the fridge.","Heat a pan and cook the meat with its sauce, stirring, until cooked through with no pink.","Add the tofu in chunks and warm through for 2 min.","Pour in the beaten eggs, let them set gently, and serve."]},
 {id:"napa",meal:"Dinner",name:"Napa cabbage with tofu puffs",kcal:404, mins:15, color:"#2f6470", tiktok:"https://vt.tiktok.com/ZStLHVhU5/",
 frozen:["1 kit: 340g napa cabbage, 8 tofu puffs, minced garlic"],
-fresh:["1 tbsp soy sauce","1 tbsp oyster sauce","Chilli powder","A splash of water"],
-steps:["Put the frozen kit in a pan with a splash of water.","Cover and cook on medium for 6–8 min.","Add soy sauce, oyster sauce and chilli powder.","Simmer uncovered for 3 min, until the puffs soak up the sauce."]}
+fresh:["1 tbsp soy sauce","1 tbsp oyster sauce","Chilli powder","30g water"],
+steps:["Put the frozen kit in a pan with the water.","Cover and cook on medium for 6–8 min.","Add soy sauce, oyster sauce and chilli powder.","Simmer uncovered for 3 min, until the puffs soak up the sauce."]}
 ];
