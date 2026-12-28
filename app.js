@@ -7,7 +7,7 @@ const chips = (attr, options, current) => `<div class="chips">${options.map(([v,
 function home() {
   return `<h1>What are we cooking?</h1>` +
     chips("filter", [["All", "All"], ["Lunch", "Lunch (lighter)"], ["Dinner", "Dinner (heavier)"]], filter) +
-    `<div class="grid">` + RECIPES.filter(r => filter == "All" || r.meal == filter).map(r =>
+    `<div class="grid">` + RECIPES.filter(r => filter == "All" || r.meal.includes(filter)).map(r =>
       `<a class="tile" href="#${r.id}"><span class="cover" style="--c:${r.color};--img:url(images/${r.id}.svg)"><i>${r.meal}</i></span><b>${r.name}</b><small>${r.mins} min · ${r.kcal} kcal</small></a>`
     ).join("") + `</div>`;
 }
